@@ -1071,7 +1071,7 @@ def run_snakemake(snake_file,
     snakemake_dir = _ensure_directory(os.path.join(working_dir, directory_name))
 
     snake_file = get_snakefile_path(snake_file)
-    cmd = ["snakemake", "--snakefile", snake_file, "--directory", snakemake_dir]
+    cmd = ["snakemake", "--snakefile", snake_file, "--directory", snakemake_dir, "--persistence-backend", "db"]
 
     ## Whether to do a local run (no remote execution, head node of an HPC or local machine)
     ## Or a cluster run
